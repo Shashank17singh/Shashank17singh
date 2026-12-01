@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="385" height="174" viewBox="0 0 385 174" role="img" aria-label="Most used languages">
   <rect x="0.5" y="0.5" width="384" height="173" rx="8" fill="#0F172A" stroke="#1E293B"/>
   <text x="24" y="36" fill="#3B82F6" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="17" font-weight="600">Most used languages</text>
-  <rect x="24.00" y="54" width="174.75" height="8" fill="#3572A5"/>
-  <rect x="198.75" y="54" width="88.58" height="8" fill="#3178c6"/>
-  <rect x="287.33" y="54" width="50.17" height="8" fill="#f34b7d"/>
-  <rect x="337.51" y="54" width="14.08" height="8" fill="#e34c26"/>
-  <rect x="351.59" y="54" width="5.87" height="8" fill="#663399"/>
+  <rect x="24.00" y="54" width="174.85" height="8" fill="#3572A5"/>
+  <rect x="198.85" y="54" width="88.53" height="8" fill="#3178c6"/>
+  <rect x="287.38" y="54" width="50.14" height="8" fill="#f34b7d"/>
+  <rect x="337.52" y="54" width="14.07" height="8" fill="#e34c26"/>
+  <rect x="351.60" y="54" width="5.87" height="8" fill="#663399"/>
   <rect x="357.46" y="54" width="3.54" height="8" fill="#f1e05a"/>
   <circle cx="29" cy="85" r="5" fill="#3572A5"/>
-  <text x="40" y="90" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13">Python 51.2%</text>
+  <text x="40" y="90" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13">Python 51.3%</text>
   <circle cx="199" cy="85" r="5" fill="#3178c6"/>
   <text x="210" y="90" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13">TypeScript 26.0%</text>
   <circle cx="29" cy="111" r="5" fill="#f34b7d"/>
