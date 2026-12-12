@@ -1,19 +1,24 @@
 # Shashank Singh
 
-I build C++ engines, Python backends and applied AI tools. Final-year Computer Science (AI) student at the University of Lucknow, open to software engineering and data science roles.
+I build backend services, real-time web apps, and applied AI tools with Python, TypeScript, and C++. I’m a final-year B.Tech Computer Science and Engineering (AI) student at the University of Lucknow, with expected graduation in May 2027. I’m open to graduate roles and internships in software engineering and applied AI.
 
 You can find me on my [portfolio](https://shashank17singh.github.io/), [LinkedIn](https://linkedin.com/in/shashank17singh) and [Codolio](https://codolio.com/profile/Shashank17singh), or write to [shashanksingh1709@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=shashanksingh1709@gmail.com).
 
 ---
+
+## Experience
+
+- **Handshake AI Fellowship · AI Trainer · July–October 2026**. Created STEM prompts with answers, worked solutions, and references. Evaluated AI-generated responses on generalist projects.
+- **AfterQuery · AI Trainer · November 2026**. Wrote image-based STEM problems with worked solutions and reference answers.
 
 ## Featured projects
 
 | Project | What it does | Built with | Demo / Output |
 | :------ | :----------- | :--------- | :------------ |
 | [Agentic Fraud Sentinel](https://github.com/Shashank17singh/Agentic-Fraud-Sentinel) | Card fraud detection on 590K real transactions: a tuned XGBoost model (0.888 ROC-AUC), SHAP reasons for every score, and a LangGraph flow that pauses risky cases for an analyst. | Python, XGBoost, LangGraph, SHAP, FastAPI, Docker | [Live demo](https://agentic-fraud-sentinel.streamlit.app/) |
-| [CodeSync](https://github.com/Shashank17singh/CodeSync) | A browser code editor where a whole room types in one file, with live cursors, chat, history, sandboxed runs under gVisor and an online judge. | React, TypeScript, Yjs, Fastify, Neon PostgreSQL, Redis | [Live demo](https://codesync-team.vercel.app)<br/>*(demo@codesync.dev / DemoPassword123!)* |
+| [CodeSync](https://github.com/Shashank17singh/CodeSync) | A browser code editor where a whole room types in one file, with live cursors, chat, history, sandboxed runs under gVisor and an online judge. | React, TypeScript, Yjs, Fastify, Neon PostgreSQL, Redis | [Live demo](https://codesync-team.vercel.app) |
 | [Hotseat](https://github.com/Shashank17singh/Hotseat) | A spoken mock interview that builds questions from your resume, follows up on your answers and scores each one. | Next.js, TypeScript, Groq, Whisper | [Live demo](https://hotseat-black-chi.vercel.app/) |
-| [TruthLens](https://github.com/Shashank17singh/TruthLens) | A multi-modal AI detection system for visual, acoustic, and text deepfakes with Grad-CAM heatmaps, 2D DCT spectral analysis, and tamper-evident HMAC-SHA256 PDF audit reports. | PyTorch, ONNX Runtime, FastAPI, React, TypeScript | [Live demo](https://truthlens-forensic.vercel.app/)<br/>*(demo@truthlens.ai / DemoPassword123!)* |
+| [TruthLens](https://github.com/Shashank17singh/TruthLens) | A multi-modal AI detection system for visual, acoustic, and text deepfakes with Grad-CAM heatmaps, 2D DCT spectral analysis, and tamper-evident HMAC-SHA256 PDF audit reports. | PyTorch, ONNX Runtime, FastAPI, React, TypeScript | [Live demo](https://truthlens-forensic.vercel.app/) |
 | [UPI-Mesh](https://github.com/Shashank17singh/UPI-Mesh) | An offline-first payments backend with hybrid RSA-2048 and AES-256-GCM encryption, relayed over a simulated Bluetooth mesh, with ciphertext-hash idempotency against replays. | Python, FastAPI, SQLite, Docker | [Live demo](https://upi-mesh.duckdns.org/) |
 | [DPI Engine](https://github.com/Shashank17singh/DPI-Engine) | A C++17 deep packet inspection engine that rebuilds TCP and UDP flows and classifies traffic by TLS SNI and HTTP Host, keeping each flow on one thread with consistent hashing. | C++17, libpcap, multithreading | [View output](https://github.com/Shashank17singh/DPI-Engine/blob/main/dpi-engine.png) |
 
