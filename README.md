@@ -2,7 +2,7 @@
 
 I build backend services, real-time web apps, and applied AI tools with Python, TypeScript, and C++. I’m a final-year B.Tech Computer Science and Engineering (AI) student at the University of Lucknow, with expected graduation in May 2027. I’m open to graduate roles and internships in software engineering and applied AI.
 
-You can find me on my [portfolio](https://shashank17singh.github.io/), [LinkedIn](https://linkedin.com/in/shashank17singh) and [Codolio](https://codolio.com/profile/Shashank17singh), or write to [shashanksingh1709@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=shashanksingh1709@gmail.com).
+You can find me on my [portfolio](https://shashank17singh.github.io/), [résumé](https://drive.google.com/file/d/11gQvjD-2AcimDXsaDe0kD3SA_xHDAXK7/view), [LinkedIn](https://linkedin.com/in/shashank17singh) and [Codolio](https://codolio.com/profile/Shashank17singh), or write to [shashanksingh1709@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=shashanksingh1709@gmail.com).
 
 ---
 
