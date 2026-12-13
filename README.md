@@ -8,7 +8,7 @@ You can find me on my [portfolio](https://shashank17singh.github.io/), [LinkedIn
 
 ## Experience
 
-- **Handshake AI Fellowship · AI Trainer · July–October 2026**. Created STEM prompts with answers, worked solutions, and references. Evaluated AI-generated responses on generalist projects.
+- **Handshake AI Fellowship · AI Trainer · October 2026**. Created STEM prompts with answers, worked solutions, and references. Evaluated AI-generated responses on generalist projects.
 - **AfterQuery · AI Trainer · November 2026**. Wrote image-based STEM problems with worked solutions and reference answers.
 
 ## Featured projects
