@@ -1,0 +1,30 @@
+name: jscpd gate
+description: Fail when jscpd finds an unaccepted duplicate.
+inputs:
+  legacy-exclusions:
+    description: Use the same generated-file exclusions as the portfolio scan.
+    default: 'false'
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
+      with:
+        node-version: '22'
+        package-manager-cache: false
+    - name: Scan for duplicates
+      shell: bash
+      env:
+        JSCPD_LEGACY_EXCLUSIONS: ${{ inputs.legacy-exclusions }}
+      run: |
+        set -euo pipefail
+        scratch="$(mktemp -d "$RUNNER_TEMP/jscpd-gate.XXXXXXXX")"
+        (
+          cd "$scratch"
+          npm install --ignore-scripts --no-audit --no-fund --no-package-lock --save-exact jscpd@5.4.3
+        )
+        ignore='**/node_modules/**,**/dist/**,**/build/**,**/.next/**,**/.git/**,**/.venv*/**,**/coverage/**,**/*.min.js,**/*.lock,**/*lock.json,**/*lock.yaml,**/.env*'
+        if [ "$JSCPD_LEGACY_EXCLUSIONS" = true ]; then
+          ignore+=',**/*.min.css,**/out/**,**/opencv/haarcascades/**,**/include/httplib.h'
+        fi
+        node "$scratch/node_modules/jscpd/run-jscpd.js" --reporters json --output "$scratch" --ignore "$ignore" .
+        node "$GITHUB_ACTION_PATH/check-report.cjs" "$scratch/jscpd-report.json"

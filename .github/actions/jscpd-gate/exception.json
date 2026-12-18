@@ -1,0 +1,17 @@
+{
+  "repository": "shashank17singh/jailbreak",
+  "format": "python",
+  "locations": [
+    {
+      "path": "jailbreak/llm.py",
+      "start": 42,
+      "end": 47
+    },
+    {
+      "path": "jailbreak/llm.py",
+      "start": 71,
+      "end": 76
+    }
+  ],
+  "fragment_sha256": "dd4eaaa8b53575e5da7a62bca54ae228e59124435fdd3a946ea71e43f6d579dd"
+}
