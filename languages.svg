@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="385" height="200" viewBox="0 0 385 200" role="img" aria-label="Most used languages">
   <rect x="0.5" y="0.5" width="384" height="199" rx="8" fill="#0F172A" stroke="#1E293B"/>
   <text x="24" y="36" fill="#3B82F6" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="17" font-weight="600">Most used languages</text>
-  <rect x="24.00" y="54" width="159.71" height="8" fill="#3572A5"/>
-  <rect x="183.71" y="54" width="109.30" height="8" fill="#3178c6"/>
-  <rect x="293.01" y="54" width="42.74" height="8" fill="#f34b7d"/>
-  <rect x="335.76" y="54" width="13.26" height="8" fill="#e34c26"/>
-  <rect x="349.01" y="54" width="6.61" height="8" fill="#663399"/>
-  <rect x="355.63" y="54" width="5.37" height="8" fill="#f1e05a"/>
+  <rect x="24.00" y="54" width="160.02" height="8" fill="#3572A5"/>
+  <rect x="184.02" y="54" width="109.11" height="8" fill="#3178c6"/>
+  <rect x="293.13" y="54" width="42.67" height="8" fill="#f34b7d"/>
+  <rect x="335.80" y="54" width="13.23" height="8" fill="#e34c26"/>
+  <rect x="349.03" y="54" width="6.60" height="8" fill="#663399"/>
+  <rect x="355.64" y="54" width="5.36" height="8" fill="#f1e05a"/>
   <circle cx="29" cy="85" r="5" fill="#3572A5"/>
-  <text x="40" y="90" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13">Python 46.8%</text>
+  <text x="40" y="90" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13">Python 46.9%</text>
   <circle cx="199" cy="85" r="5" fill="#3178c6"/>
-  <text x="210" y="90" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13">TypeScript 32.1%</text>
+  <text x="210" y="90" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13">TypeScript 32.0%</text>
   <circle cx="29" cy="111" r="5" fill="#f34b7d"/>
   <text x="40" y="116" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13">C++ 12.5%</text>
   <circle cx="199" cy="111" r="5" fill="#e34c26"/>
