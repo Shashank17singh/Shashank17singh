@@ -1,0 +1,347 @@
+name: Portfolio CI coverage audit
+'on':
+  push:
+    branches:
+      - audit/portfolio-ci-coverage
+permissions:
+  contents: read
+jobs:
+  ruff:
+    name: ruff / ${{ matrix.repo }} @ ${{ matrix.rev }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          repository: ${{ github.repository_owner }}/${{ matrix.repo }}
+          ref: ${{ matrix.sha }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Install Ruff
+        run: python -m pip install ruff==0.17.6
+      - name: Lint Python
+        run: |-
+          if [[ "$AUDIT_REPO" == Jailbreak ]]; then
+            ruff check . --extend-exclude jailbreak/app.py,jailbreak/llm.py
+          else
+            ruff check .
+          fi
+        env:
+          AUDIT_REPO: ${{ matrix.repo }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - repo: CampusMind
+            sha: 80f537615d24bb85c4fddac2a7575da51aa25f79
+            rev: 80f53761
+          - repo: DPI-Engine
+            sha: ce8c6b2ccf4e7e9a5174f6e36423be1968dbb2b6
+            rev: ce8c6b2c
+          - repo: Home-Prices-Suite
+            sha: 85bfcaf0a0f1fb348e4cdbdb135aac0dfe3eacb6
+            rev: 85bfcaf0
+          - repo: Hotseat
+            sha: 05d6f2d157483ead6f336900691248cb13cdf754
+            rev: 05d6f2d1
+          - repo: Hotseat
+            sha: 0d899a57337788f17b8cd5f575d10353347a13b9
+            rev: 0d899a57
+          - repo: Hotseat
+            sha: 1699653d9bf4a9f5e71981e57a33430ec1f254e8
+            rev: 1699653d
+          - repo: Hotseat
+            sha: 16c8a345e8092ea9dfa5c7f925d9bf258671e3f5
+            rev: 16c8a345
+          - repo: Hotseat
+            sha: 20da33ac205b94733b449dd484d74924f17d0502
+            rev: 20da33ac
+          - repo: Hotseat
+            sha: 2c30a2eb689636965bd45f1ba5c185a569cef993
+            rev: 2c30a2eb
+          - repo: Hotseat
+            sha: 2f37e5a0a889696164d4777af0fd43c78068d756
+            rev: 2f37e5a0
+          - repo: Hotseat
+            sha: 520652760835ae080c8dab3e741407bd816c87ed
+            rev: '52065276'
+          - repo: Hotseat
+            sha: 65548904fa269a2d782628a0b85c999f31ea41ac
+            rev: '65548904'
+          - repo: Hotseat
+            sha: 669dc4103786684aff7e712c1a2699171afb6ef4
+            rev: 669dc410
+          - repo: Hotseat
+            sha: 6d12f699a674429001404af14d7a8ab29de8e3f8
+            rev: 6d12f699
+          - repo: Hotseat
+            sha: bb64ef452a817c34558ea07fb696fcdfb9ed4d73
+            rev: bb64ef45
+          - repo: Hotseat
+            sha: bc05862b7e4cc315757f5f15b950b7c893a721f6
+            rev: bc05862b
+          - repo: Hotseat
+            sha: cdfc88862f0d6598f4edceb65dfdfe3d3de2a6dd
+            rev: cdfc8886
+          - repo: Hotseat
+            sha: ee9664b02afd0c09ae3ff6a677238a633ff137d2
+            rev: ee9664b0
+          - repo: Jailbreak
+            sha: 46554f12486c2e3f3d001aa80297f88f8cf050bd
+            rev: 46554f12
+          - repo: Learning-Analytics-Engine
+            sha: 758654c5fcb10ae15157dd129655637535ebe660
+            rev: 758654c5
+          - repo: Shashank17singh
+            sha: edeebcdbe3970c9dd4b940e8d6f38f9f511f95a2
+            rev: edeebcdb
+          - repo: SolarWind-Forecaster
+            sha: 827bdfc92a6c5933ba243ac0a7a33bfda013225b
+            rev: 827bdfc9
+          - repo: TruthLens
+            sha: 4f929b36fe039abe3623b131ccabbf9979d64c09
+            rev: 4f929b36
+          - repo: UPI-Mesh
+            sha: d1ca91c032e52f9bd09e0ce3c635c662fa597777
+            rev: d1ca91c0
+          - repo: Your-Own-AI
+            sha: 0f632a1e1f2670164b16136de48f2508dfa15773
+            rev: 0f632a1e
+          - repo: shashank17singh.github.io
+            sha: 4e89faf0fe27ed7fc8465071672170ee037cb71d
+            rev: 4e89faf0
+          - repo: shashank17singh.github.io
+            sha: 89f5c9e93ff3bbc3b8dadc67bf7eb21db51f3f0f
+            rev: 89f5c9e9
+  jscpd:
+    name: jscpd / ${{ matrix.repo }} @ ${{ matrix.rev }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          repository: ${{ github.repository_owner }}/${{ matrix.repo }}
+          ref: ${{ matrix.sha }}
+      - uses: Shashank17singh/Shashank17singh/.github/actions/jscpd-gate@c2678d726e54f031396bcee0577e49d6ba67ead3
+        with:
+          legacy-exclusions: ${{ matrix.legacy }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - repo: Code-Sentinel
+            sha: 5af48994b89961d85e5b226747d425d31b62f3f1
+            rev: 5af48994
+            legacy: 'true'
+          - repo: Code-Sentinel
+            sha: d0097db80dd588ff24ba759bcfec58852193a1a6
+            rev: d0097db8
+            legacy: 'true'
+          - repo: CodeSync
+            sha: 31a4d4ee61d27ee9589c3ff53a4ae41afcfa1105
+            rev: 31a4d4ee
+            legacy: 'false'
+          - repo: CodeSync
+            sha: 9fa74ba1993ebd936b1ccf7bc1a723a7a3b024a6
+            rev: 9fa74ba1
+            legacy: 'false'
+          - repo: Customer-Churn-Prediction
+            sha: 16a003b308f9a841fc7c34cae307832dd96fabb1
+            rev: 16a003b3
+            legacy: 'true'
+          - repo: Hotseat
+            sha: 05d6f2d157483ead6f336900691248cb13cdf754
+            rev: 05d6f2d1
+            legacy: 'false'
+          - repo: Hotseat
+            sha: 0d899a57337788f17b8cd5f575d10353347a13b9
+            rev: 0d899a57
+            legacy: 'false'
+          - repo: Hotseat
+            sha: 1699653d9bf4a9f5e71981e57a33430ec1f254e8
+            rev: 1699653d
+            legacy: 'false'
+          - repo: Hotseat
+            sha: 16c8a345e8092ea9dfa5c7f925d9bf258671e3f5
+            rev: 16c8a345
+            legacy: 'false'
+          - repo: Hotseat
+            sha: 20da33ac205b94733b449dd484d74924f17d0502
+            rev: 20da33ac
+            legacy: 'false'
+          - repo: Hotseat
+            sha: 2c30a2eb689636965bd45f1ba5c185a569cef993
+            rev: 2c30a2eb
+            legacy: 'false'
+          - repo: Hotseat
+            sha: 520652760835ae080c8dab3e741407bd816c87ed
+            rev: '52065276'
+            legacy: 'false'
+          - repo: Hotseat
+            sha: 65548904fa269a2d782628a0b85c999f31ea41ac
+            rev: '65548904'
+            legacy: 'false'
+          - repo: Hotseat
+            sha: 669dc4103786684aff7e712c1a2699171afb6ef4
+            rev: 669dc410
+            legacy: 'false'
+          - repo: Hotseat
+            sha: 6d12f699a674429001404af14d7a8ab29de8e3f8
+            rev: 6d12f699
+            legacy: 'false'
+          - repo: Hotseat
+            sha: bb64ef452a817c34558ea07fb696fcdfb9ed4d73
+            rev: bb64ef45
+            legacy: 'false'
+          - repo: Hotseat
+            sha: bc05862b7e4cc315757f5f15b950b7c893a721f6
+            rev: bc05862b
+            legacy: 'false'
+          - repo: Hotseat
+            sha: cdfc88862f0d6598f4edceb65dfdfe3d3de2a6dd
+            rev: cdfc8886
+            legacy: 'false'
+          - repo: Hotseat
+            sha: ee9664b02afd0c09ae3ff6a677238a633ff137d2
+            rev: ee9664b0
+            legacy: 'false'
+  tests-80f53761-backend:
+    name: tests / CampusMind @ 80f53761 / backend
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: &id001
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          repository: Shashank17singh/CampusMind
+          ref: 80f537615d24bb85c4fddac2a7575da51aa25f79
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: false
+      - name: Install backend dependencies
+        run: uv sync --frozen
+        working-directory: backend
+      - name: Run backend tests
+        run: uv run pytest -ra -m "not model"
+        working-directory: backend
+  tests-80f53761-frontend:
+    name: tests / CampusMind @ 80f53761 / frontend
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          repository: Shashank17singh/CampusMind
+          ref: 80f537615d24bb85c4fddac2a7575da51aa25f79
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Install dependencies
+        run: npm ci
+        working-directory: frontend
+      - name: Run tests
+        run: npm test
+        working-directory: frontend
+  tests-ce8c6b2c-tests:
+    name: tests / DPI-Engine @ ce8c6b2c / tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          repository: Shashank17singh/DPI-Engine
+          ref: ce8c6b2ccf4e7e9a5174f6e36423be1968dbb2b6
+      - name: Build unit tests
+        run: g++ -std=c++17 -O0 -Iinclude tests/test_extractors.cpp src/sni_extractor.cpp -o "$RUNNER_TEMP/unit-tests"
+      - name: Run unit tests
+        run: '"$RUNNER_TEMP/unit-tests"'
+  tests-46554f12-tests:
+    name: tests / Jailbreak @ 46554f12 / tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          repository: Shashank17singh/Jailbreak
+          ref: 46554f12486c2e3f3d001aa80297f88f8cf050bd
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: false
+      - name: Install locked test dependencies
+        run: uv sync --frozen --group dev
+      - name: Run defensive checks
+        run: |-
+          cases=(tests/test_config.py)
+          if [[ -f tests/test_history.py ]]; then
+            cases+=(tests/test_history.py)
+          fi
+          if [[ -f tests/test_app.py ]]; then
+            cases+=(tests/test_app.py::test_pages_and_redirect)
+          fi
+          uv run --frozen pytest -q -ra "${cases[@]}"
+  tests-758654c5-tests:
+    name: tests / Learning-Analytics-Engine @ 758654c5 / tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: *id001
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          repository: Shashank17singh/Learning-Analytics-Engine
+          ref: 758654c5fcb10ae15157dd129655637535ebe660
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt pytest
+      - name: Run tests
+        run: python -m pytest -ra tests
+  tests-0f632a1e-tests:
+    name: tests / Your-Own-AI @ 0f632a1e / tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          repository: Shashank17singh/Your-Own-AI
+          ref: 0f632a1e1f2670164b16136de48f2508dfa15773
+      - name: Build unit tests
+        run: g++ -std=c++17 -O0 -Iinclude tests/test_vector_engine.cpp -o "$RUNNER_TEMP/unit-tests"
+      - name: Run unit tests
+        run: '"$RUNNER_TEMP/unit-tests"'
+  tests-89f5c9e9-tests:
+    name: tests / shashank17singh.github.io @ 89f5c9e9 / tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: *id001
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          repository: Shashank17singh/shashank17singh.github.io
+          ref: 89f5c9e93ff3bbc3b8dadc67bf7eb21db51f3f0f
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: python -m pip install -r api/requirements.txt pytest
+      - name: Run tests
+        run: python -m pytest -ra tests
