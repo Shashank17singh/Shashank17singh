@@ -14,7 +14,7 @@ You can find me on my [portfolio](https://shashank17singh.github.io/), [résumé
 
 ## Experience
 
-- **AfterQuery · AI Trainer – STEM · November 2026**. Wrote image-based STEM problems, step-by-step golden solutions and reference answers.
+- **AfterQuery · AI Trainer · November 2026**. Wrote image-based STEM problems, step-by-step golden solutions and reference answers.
 - **Handshake AI Fellowship · AI Trainer · October 2026**. Created STEM prompts and reference answers, wrote step-by-step golden solutions with supporting references, and evaluated AI-generated responses on generalist projects.
 - **Ethara AI · LLM Post-Training Intern · April–May 2026**. Prepared and annotated data for LLM post-training workflows across generalist and evaluation projects. Evaluated model responses for accuracy, relevance, completeness, safety and instruction adherence. Compared model responses using established evaluation rubrics and provided reasoned preference judgments. Performed quality assurance checks to maintain annotation consistency.
 
