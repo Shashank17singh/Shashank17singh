@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="385" height="200" viewBox="0 0 385 200" role="img" aria-label="Most used languages">
   <rect x="0.5" y="0.5" width="384" height="199" rx="8" fill="#0F172A" stroke="#1E293B"/>
   <text x="24" y="36" fill="#3B82F6" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="17" font-weight="600">Most used languages</text>
-  <rect x="24.00" y="54" width="158.38" height="8" fill="#3572A5"/>
-  <rect x="182.38" y="54" width="110.85" height="8" fill="#3178c6"/>
-  <rect x="293.22" y="54" width="42.88" height="8" fill="#f34b7d"/>
-  <rect x="336.11" y="54" width="12.96" height="8" fill="#e34c26"/>
-  <rect x="349.06" y="54" width="6.59" height="8" fill="#663399"/>
-  <rect x="355.65" y="54" width="5.35" height="8" fill="#f1e05a"/>
+  <rect x="24.00" y="54" width="157.54" height="8" fill="#3572A5"/>
+  <rect x="181.54" y="54" width="111.96" height="8" fill="#3178c6"/>
+  <rect x="293.50" y="54" width="43.31" height="8" fill="#f34b7d"/>
+  <rect x="336.81" y="54" width="12.47" height="8" fill="#e34c26"/>
+  <rect x="349.28" y="54" width="6.31" height="8" fill="#663399"/>
+  <rect x="355.60" y="54" width="5.40" height="8" fill="#f1e05a"/>
   <circle cx="29" cy="85" r="5" fill="#3572A5"/>
-  <text x="40" y="90" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13">Python 46.4%</text>
+  <text x="40" y="90" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13">Python 46.2%</text>
   <circle cx="199" cy="85" r="5" fill="#3178c6"/>
-  <text x="210" y="90" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13">TypeScript 32.5%</text>
+  <text x="210" y="90" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13">TypeScript 32.8%</text>
   <circle cx="29" cy="111" r="5" fill="#f34b7d"/>
-  <text x="40" y="116" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13">C++ 12.6%</text>
+  <text x="40" y="116" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13">C++ 12.7%</text>
   <circle cx="199" cy="111" r="5" fill="#e34c26"/>
-  <text x="210" y="116" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13">HTML 3.8%</text>
+  <text x="210" y="116" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13">HTML 3.7%</text>
   <circle cx="29" cy="137" r="5" fill="#663399"/>
   <text x="40" y="142" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13">CSS 1.9%</text>
   <circle cx="199" cy="137" r="5" fill="#f1e05a"/>
