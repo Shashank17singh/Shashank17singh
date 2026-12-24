@@ -8,7 +8,7 @@ I built CodeSync, a real-time collaborative code editor, and Hotseat, a voice-ba
 
 I’m open to graduate roles and internships in backend engineering, full-stack development, and applied AI.
 
-You can find me on my [portfolio](https://shashank17singh.github.io/), [résumé](https://drive.google.com/file/d/11gQvjD-2AcimDXsaDe0kD3SA_xHDAXK7/view), [LinkedIn](https://linkedin.com/in/shashank17singh) and [Codolio](https://codolio.com/profile/Shashank17singh), or write to [shashanksingh1709@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=shashanksingh1709@gmail.com).
+You can find me on my [portfolio](https://shashank17singh.github.io/), [Resume](https://drive.google.com/file/d/11gQvjD-2AcimDXsaDe0kD3SA_xHDAXK7/view), [LinkedIn](https://linkedin.com/in/shashank17singh) and [Codolio](https://codolio.com/profile/Shashank17singh), or write to [shashanksingh1709@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=shashanksingh1709@gmail.com).
 
 ---
 
@@ -22,10 +22,10 @@ You can find me on my [portfolio](https://shashank17singh.github.io/), [résumé
 
 | Project | What it does | Built with | Demo / Output |
 | :------ | :----------- | :--------- | :------------ |
-| [Agentic Fraud Sentinel](https://github.com/Shashank17singh/Agentic-Fraud-Sentinel) | Card fraud detection on 590K real transactions: a tuned XGBoost model (0.888 ROC-AUC), SHAP reasons for every score, and a LangGraph flow that pauses risky cases for an analyst. | Python, XGBoost, LangGraph, SHAP, FastAPI, Docker | [Live demo](https://agentic-fraud-sentinel.streamlit.app/) |
-| [CodeSync](https://github.com/Shashank17singh/CodeSync) | A browser code editor where a whole room types in one file, with live cursors, chat, history, sandboxed runs under gVisor and an online judge. | React, TypeScript, Yjs, Fastify, Neon PostgreSQL, Redis | [Live demo](https://codesync-team.vercel.app)<br/>*(demo@codesync.dev / DemoPassword123!)* |
-| [Hotseat](https://github.com/Shashank17singh/Hotseat) | A spoken mock interview that builds questions from your resume, follows up on your answers and scores each one. | Next.js, TypeScript, Groq, Whisper | [Live demo](https://hotseat-black-chi.vercel.app/) |
-| [TruthLens](https://github.com/Shashank17singh/TruthLens) | A multi-modal AI detection system for visual, acoustic, and text deepfakes with Grad-CAM heatmaps, 2D DCT spectral analysis, and tamper-evident HMAC-SHA256 PDF audit reports. | PyTorch, ONNX Runtime, FastAPI, React, TypeScript | [Live demo](https://truthlens-forensic.vercel.app/)<br/>*(demo@truthlens.ai / DemoPassword123!)* |
+| [Agentic Fraud Sentinel](https://github.com/Shashank17singh/Agentic-Fraud-Sentinel) | Explainable XGBoost fraud detection using 590,540 IEEE-CIS transactions; 0.8875 ROC-AUC on 118,108 chronologically held-out test transactions, with SHAP and LangGraph analyst review. | Python, XGBoost, LangGraph, SHAP, FastAPI, Docker | [Live demo](https://agentic-fraud-sentinel.streamlit.app/) |
+| [CodeSync](https://github.com/Shashank17singh/CodeSync) | Collaborative IDE with Yjs, live cursors and sandboxed runs. A single local in-memory load test measured 39 ms p95 latency with 500 simulated users at 1 edit/s each. | React, TypeScript, Yjs, Fastify, Neon PostgreSQL, Redis | [Guest demo](https://codesync-team.vercel.app/guest) |
+| [Hotseat](https://github.com/Shashank17singh/Hotseat) | Voice-based mock interviews with Resume-based questions, adaptive follow-ups and scored feedback. Includes 7 company tracks, 84 original scenarios and 15-question practice rounds. | Next.js, TypeScript, Groq, Whisper | [Live demo](https://hotseat-black-chi.vercel.app/) |
+| [TruthLens](https://github.com/Shashank17singh/TruthLens) | A multi-modal AI detection system for visual, acoustic, and text deepfakes with Grad-CAM heatmaps, 2D DCT spectral analysis, and tamper-evident HMAC-SHA256 PDF audit reports. | PyTorch, ONNX Runtime, FastAPI, React, TypeScript | [Live demo](https://truthlens-forensic.vercel.app/) (use Instant Demo) |
 | [UPI-Mesh](https://github.com/Shashank17singh/UPI-Mesh) | An offline-first payments backend with hybrid RSA-2048 and AES-256-GCM encryption, relayed over a simulated Bluetooth mesh, with ciphertext-hash idempotency against replays. | Python, FastAPI, SQLite, Docker | [Live demo](https://upi-mesh.duckdns.org/) |
 | [DPI Engine](https://github.com/Shashank17singh/DPI-Engine) | A C++17 deep packet inspection engine that rebuilds TCP and UDP flows and classifies traffic by TLS SNI and HTTP Host, keeping each flow on one thread with consistent hashing. | C++17, libpcap, multithreading | [View output](https://github.com/Shashank17singh/DPI-Engine/blob/main/dpi-engine.png) |
 
